@@ -1,0 +1,9 @@
+/* SuperManage PRO — Global overrides */
+
+/* Remove default Vite boilerplate constraints */
+#root {
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
